@@ -3,6 +3,7 @@
 - **Дата:** 2026-11-28
 - **Контрибьютор:** @alvlarin
 - **Ссылка (ветка/коммит):** https://github.com/itslarin/ii_onboarding_lab_shortlink/pull/3
+- **Цель работ:** первичный прогон лабы без стороннего вмешательства
 
 ## Описание
 GLM 5.3 flash. Постановка [docs/lab01/lab01.md](../docs/lab01/lab01.md) → openspec (`proposal.md`, `specs/`, `tasks.md`), сгенерированы без правок. Код сгенерён из спек и конфигов, залит без изменений.
